@@ -1,10 +1,10 @@
 {
-  "schoolName": "Zion International School",
+  "schoolName": "school_1",
   "tagline": "Future-ready learning with strong values.",
   "logo": {
     "text": "Z",
     "image": "",
-    "alt": "Zion International School logo"
+    "alt": "school_1 logo"
   },
   "favicon": "/favicon.svg",
   "labels": {
@@ -13,7 +13,7 @@
     "mainNavigation": "Main navigation",
     "schoolStatistics": "School statistics"
   },
-  "email": "hello@zionschool.edu",
+  "email": "hello@school1.edu",
   "phone": "+91 98765 43210",
   "address": "120 Academy Lane, Springfield, USA",
   "hours": "Mon-Fri, 8:00 AM - 4:30 PM",

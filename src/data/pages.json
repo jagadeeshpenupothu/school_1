@@ -45,7 +45,7 @@
     "hero": {
       "enabled": true,
       "eyebrow": "Gallery",
-      "title": "A look inside everyday learning at Zion.",
+      "title": "A look inside everyday learning at school_1.",
       "text": "Use this page to showcase real campus photography as your school content grows."
     },
     "gallery": {
@@ -59,7 +59,7 @@
   "teachers": {
     "page": {
       "title": "Teachers",
-      "description": "Meet the educators and mentors at Zion International School."
+      "description": "Meet the educators and mentors at school_1."
     },
     "hero": {
       "enabled": true,

@@ -13,7 +13,7 @@
     "enabled": true,
     "eyebrow": "About school",
     "title": "Learning that feels rigorous, human, and connected to real life.",
-    "text": "Zion International School is designed for families who want academic strength without losing warmth, creativity, and personal attention. Students learn through clear instruction, thoughtful projects, and meaningful community life.",
+    "text": "school_1 is designed for families who want academic strength without losing warmth, creativity, and personal attention. Students learn through clear instruction, thoughtful projects, and meaningful community life.",
     "image": {
       "src": "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=1400&q=82",
       "alt": "Students learning together on campus"
@@ -28,13 +28,13 @@
     ]
   },
   "page": {
-    "title": "Zion International School",
+    "title": "school_1",
     "description": "Future-ready learning with strong values."
   },
   "cta": {
     "enabled": true,
     "eyebrow": "Start the conversation",
-    "title": "Discover whether Zion is the right fit for your family.",
+    "title": "Discover whether school_1 is the right fit for your family.",
     "text": "Schedule a tour, ask about admissions, or request program details from our enrollment team.",
     "buttons": [
       {
@@ -91,7 +91,7 @@
     ],
     "eyebrow": "Admissions open for 2026",
     "backgroundImage": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1800&q=84",
-    "text": "Zion International School blends strong academics, caring teachers, and enriching activities so every child grows with confidence and character.",
+    "text": "school_1 blends strong academics, caring teachers, and enriching activities so every child grows with confidence and character.",
     "statisticsLabel": "School statistics",
     "highlightsLabel": "School highlights",
     "controls": {

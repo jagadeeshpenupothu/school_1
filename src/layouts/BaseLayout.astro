@@ -59,6 +59,19 @@ const themeStyle = `
     <meta property="og:type" content="website" />
     <link rel="icon" type="image/svg+xml" href={site.favicon} />
     <title>{pageTitle}</title>
+    <!-- Netlify Identity: handles admin invite acceptance and redirects logged-in users to /admin/ -->
+    <script is:inline src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+    <script is:inline>
+      if (window.netlifyIdentity) {
+        window.netlifyIdentity.on("init", (user) => {
+          if (!user) {
+            window.netlifyIdentity.on("login", () => {
+              document.location.href = "/admin/";
+            });
+          }
+        });
+      }
+    </script>
   </head>
   <body style={themeStyle}>
     <a class="skip-link" href="#main">{site.labels.skipLink}</a>
